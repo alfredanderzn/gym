@@ -1,21 +1,39 @@
 const trainers = [
   {
-    name: "ALEX MORGAN",
+    name: "JACK FILLS",
     specialty: "STRENGTH COACH",
-    image: "/images/img6.png",
+    image: "/src/assets/images/img1.png",
     number: "01",
   },
   {
-    name: "JORDAN REED",
+    name: "CARLOS BELCAST",
     specialty: "CONDITIONING COACH",
-    image: "/images/img7.png",
+    image: "/src/assets/images/imgtrain2.png",
     number: "02",
   },
   {
-    name: "SAM TAYLOR",
+    name: "DAVID LAID",
     specialty: "FITNESS COACH",
-    image: "/images/img8.png",
+    image: "/src/assets/images/imgtrain3.png",
     number: "03",
+  },
+  {
+    name: "MATIS MALLIS",
+    specialty: "STRENGTH COACH",
+    image: "/src/assets/images/imgtrain4.png",
+    number: "04",
+  },
+  {
+    name: "GRISHA",
+    specialty: "CONDITIONING COACH",
+    image: "/src/assets/images/imgtrain5.png",
+    number: "05",
+  },
+  {
+    name: "BRAYAN LOPEZ",
+    specialty: "FITNESS COACH",
+    image: "/src/assets/images/imgtrain6.png",
+    number: "06",
   },
 ];
 
