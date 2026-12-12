@@ -1,7 +1,7 @@
 const trainers = [
   {
     name: "JACK FILLS",
-    specialty: "STRENGTH COACH",
+    specialty: "STRENGTH BEST COACH",
     image: "/src/assets/images/img1.png",
     number: "01",
   },
