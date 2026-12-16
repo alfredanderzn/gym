@@ -133,7 +133,7 @@ export default function Home() {
 
             <p>
               Train with intention. Move with purpose. Build strength beyond the
-              ordinary.
+              ordinary. Your Power. Your Discipline. Your Commitment.
             </p>
 
             <a href="/classes" className="home-button">
@@ -157,7 +157,7 @@ export default function Home() {
         </section>
 
         <section className="home-feature">
-          <div className="home-eyebrow">01 / THE EXPERIENCE</div>
+          <div className="home-eyebrow">01 / THE EXPERIENCE. </div>
           <h2>
             FIND YOUR
             <br />
@@ -168,7 +168,7 @@ export default function Home() {
         </section>
 
         <section className="home-bottom">
-          <div className="home-eyebrow">YOUR NEXT CHAPTER</div>
+          <div className="home-eyebrow">YOUR NEXT CHAPTER STARTS HERE</div>
           <h2>
             MAKE IT
             <br />
